@@ -1,9 +1,11 @@
 # Hi there! 👋 I'm Shanice
 
-🎓 I'm a Computer Science student at UWI (Graduating 2025), aspiring to become a Software Engineer/Web Developer.  
-💻 I love building games, websites, and useful tools.  
-🚀 Currently learning: Java, Python, Web Development (full stack)  
-📈 Actively working on: personal projects and expanding my Git & GitHub skills.
+🎓 Computer Science graduate from UWI St. Augustine
+💻 Cybersecurity professional exploring Web Development & Full-Stack Engineering
+🌐 Currently learning to build responsive, functional websites and full-stack applications
+🚀 Building personal projects and expanding my development skills
+🛠️ Currently learning: HTML, CSS, JavaScript, React, Node.js, Git & GitHub
+📈 Interested in creating practical web solutions and eventually freelancing
 
 ---
 
@@ -14,12 +16,14 @@
 
 ---
 
-### 🔨 Projects (coming soon)
-I'll be uploading:
-- 🔫 A zombie survival game in Java
-- 🧭 A treasure-hunt game in Java
-- 🌐 My personal portfolio website
-- 💼 A simple to-do list and calculator app
+### 🔨 Projects 
+Currently building and expanding my portfolio with projects including:
+🔫 Zombie Survival Game — Java
+🧭 Treasure Hunt Game — Java
+🌐 Personal Portfolio Website
+✅ To-Do List App
+🧮 Calculator App
+🌐 Full-Stack Web Development Projects — in progress
 
 ---
 
